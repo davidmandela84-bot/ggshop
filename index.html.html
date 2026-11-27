@@ -1,0 +1,71 @@
+<!DOCTYPE html>
+<html lang="pt">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>GG Shop (DERICK) 💎 Recargas Free Fire</title>
+<style>
+:root{color-scheme:light;--bg:#f4f6f5;--card:#fff;--tx:#14201a;--mut:#5d6b64;--ac:#ff7a00;--ac2:#14201a;--bd:#dde4e0;box-sizing:border-box;padding-top:env(safe-area-inset-top,0px);padding-bottom:env(safe-area-inset-bottom,0px)}
+@media(prefers-color-scheme:dark){:root:not([data-theme="light"]){color-scheme:dark;--bg:#0f1713;--card:#17201c;--tx:#eef3f0;--mut:#9aaaa1;--ac2:#eef3f0;--bd:#26332d}}
+:root[data-theme="dark"]{color-scheme:dark;--bg:#0f1713;--card:#17201c;--tx:#eef3f0;--mut:#9aaaa1;--ac2:#eef3f0;--bd:#26332d}
+*{box-sizing:border-box}html{scroll-behavior:smooth}
+body{margin:0;background:var(--bg);color:var(--tx);font-family:system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;line-height:1.4}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--card);border-bottom:1px solid var(--bd);display:flex;align-items:center;justify-content:space-between;padding:12px 16px}
+.logo{font-weight:800;font-size:18px}.logo b{color:var(--ac)}
+nav a{color:var(--mut);text-decoration:none;font-size:13px;margin-left:14px;font-weight:600}
+.hero{text-align:center;padding:36px 16px 12px}.hero h1{margin:0 0 6px;font-size:26px}.hero p{margin:0;color:var(--mut)}
+section{max-width:960px;margin:0 auto;padding:20px 16px}
+h2{font-size:18px;margin:0 0 14px}
+.grid{display:grid;grid-template-columns:repeat(auto-fill,minmax(150px,1fr));gap:12px}
+.card{background:var(--card);border:1px solid var(--bd);border-radius:14px;padding:14px;text-align:center}
+.card .q{font-size:20px;font-weight:800}.card .q small{color:var(--ac);font-size:13px;display:block}
+.card .n{color:var(--mut);font-size:13px;margin:2px 0 6px}.card .p{font-weight:700;margin-bottom:10px}
+button{font:inherit;cursor:pointer;border:0;border-radius:10px;background:var(--ac);color:#fff;font-weight:700;padding:9px 12px;width:100%}
+button.sec{background:transparent;color:var(--mut);border:1px solid var(--bd)}
+.note{color:var(--mut);font-size:13px;margin-top:14px}.note a{color:var(--ac)}
+#m{position:fixed;inset:0;background:rgba(0,0,0,.55);display:none;align-items:center;justify-content:center;padding:16px;z-index:10}
+#m.on{display:flex}.box{background:var(--card);border-radius:16px;padding:18px;width:100%;max-width:380px}
+.box h3{margin:0 0 4px}.box .s{color:var(--mut);font-size:14px;margin-bottom:12px}
+label{display:block;font-size:13px;font-weight:600;margin:10px 0 4px}
+input{width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit}
+.row{display:flex;gap:8px;margin-top:14px}
+footer{text-align:center;color:var(--mut);font-size:12px;padding:24px 16px 40px}
+</style>
+</head>
+<body>
+<header><div class="logo">💎 GG <b>Shop</b> (DERICK)</div><nav><a href="#recargas">Recargas</a><a href="#passes">Passes</a><a href="#contas">Contas</a></nav></header>
+<div class="hero"><h1>Recargas Free Fire rápidas</h1><p>Escolhe o pacote, mete o teu ID e finaliza no WhatsApp.</p></div>
+<section id="recargas"><h2>💎 Pacotes de Diamantes</h2><div class="grid" id="g1"></div></section>
+<section id="passes"><h2>⭐ Assinaturas e Passes</h2><div class="grid" id="g2"></div></section>
+<section id="contas"><h2>🎮 Contas Free Fire</h2><div class="card">Em breve. Fala connosco no WhatsApp para contas disponíveis.</div>
+<p class="note">Não encontraste o que procuras? <a id="custom" href="#">Pede um pacote personalizado</a>.</p></section>
+<section id="pagar"><h2>💳 Como pagar</h2><div class="grid"><div class="card">📱<div class="n">PayPay</div></div><div class="card">⚡<div class="n">Transferência Express</div></div><div class="card">📡<div class="n">Unitel Money</div></div></div><div class="card" style="margin-top:12px"><div class="n">Número para pagamento</div><div class="q">949 414 235</div><button id="cp" style="margin-top:10px">Copiar número</button></div><p class="note">Faz o pagamento, depois envia o comprovativo no WhatsApp para receberes os diamantes.</p></section>
+<div id="m"><div class="box"><h3>Finalizar pedido</h3><div class="s" id="sel"></div>
+<label>ID do Free Fire</label><input id="uid" inputmode="numeric" placeholder="Ex.: 123456789">
+<label>Nick no jogo</label><input id="nick" placeholder="O teu apelido">
+<label>O teu nome</label><input id="nome" placeholder="Nome">
+<label>Método de pagamento</label><select id="met" style="width:100%;padding:10px;border:1px solid var(--bd);border-radius:10px;background:var(--bg);color:var(--tx);font:inherit"><option>PayPay</option><option>Express</option><option>Unitel Money</option></select>
+<p class="note">Paga para o <b>949414235</b> e envia o comprovativo no WhatsApp.</p>
+<div class="row"><button class="sec" id="x">Cancelar</button><button id="go">Enviar no WhatsApp</button></div>
+<p class="note">Confirma bem o ID antes de enviar.</p></div></div>
+<footer>© 2026 GG Shop (DERICK). Este site não é afiliado à Garena ou Free Fire.</footer>
+<script>
+// === CONFIGURA AQUI ===
+var WA="244951153337"; // teu número com indicativo, sem +
+var REC=[[65,13,"Mini Pack",900],[100,20,"Bronze",1300],[310,62,"Silver",3700],[520,104,"Gold",5300],[1060,212,"Platinum",11000],[2180,436,"Diamond",21500],[5600,1120,"Legend",52000]];
+var PASS=[["Econômico (47 💎)",500],["Semanal (340 💎)",2500],["Mensal (1.800 💎)",11000],["Passe de Nível",5500],["Booyah Pass",1500]];
+// ======================
+var kz=function(n){return n.toLocaleString("pt-PT")+" Kz"},cur=null,$=function(i){return document.getElementById(i)};
+function card(q,n,p,name){return '<div class="card"><div class="q">'+q+'</div><div class="n">'+n+'</div><div class="p">'+kz(p)+'</div><button data-n="'+name+'" data-p="'+p+'">Comprar</button></div>'}
+$("g1").innerHTML=REC.map(function(r){return card(r[0]+'<small>+ '+r[1]+' bónus</small>',r[2],r[3],r[2]+" ("+r[0]+"+"+r[1]+" diamantes)")}).join("");
+$("g2").innerHTML=PASS.map(function(r){return card("⭐",r[0],r[1],r[0])}).join("");
+document.addEventListener("click",function(e){var b=e.target.closest("button[data-n]");if(!b)return;cur={n:b.dataset.n,p:+b.dataset.p};$("sel").textContent=cur.n+" — "+kz(cur.p);$("m").classList.add("on")});
+$("x").onclick=function(){$("m").classList.remove("on")};
+$("go").onclick=function(){var id=$("uid").value.trim();if(!/^\d{6,}$/.test(id)){alert("Mete um ID válido do Free Fire.");return}
+var t="Olá! Quero comprar: "+cur.n+" ("+kz(cur.p)+")\nID: "+id+"\nNick: "+($("nick").value||"-")+"\nNome: "+($("nome").value||"-")+"\nPagamento: "+$("met").value+" (número 949414235)";
+window.open("https://wa.me/"+WA+"?text="+encodeURIComponent(t),"_blank")};
+$("cp").onclick=function(){var b=this;(navigator.clipboard?navigator.clipboard.writeText("949414235"):Promise.reject()).then(function(){b.textContent="Copiado ✔"},function(){b.textContent="949414235"})};
+$("custom").href="https://wa.me/"+WA+"?text="+encodeURIComponent("Olá! Gostaria de um pacote personalizado de diamantes.");
+</script>
+</body>
+</html>
